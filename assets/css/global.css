@@ -36,6 +36,10 @@
   box-sizing: border-box;
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
 /* Body */
 body {
   align-items: center;
@@ -46,6 +50,16 @@ body {
   font-family: var(--font-body);
   margin: 0;
   min-height: 100vh;
+  overflow-x: clip;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
 }
 
 /* Page */
@@ -93,8 +107,21 @@ body {
 }
 
 /* Mobile Base */
+@media (max-width: 600px) {
+  .page {
+    padding: 1.5rem 1.15rem 2.25rem;
+  }
+
+  .apps-back-button {
+    margin: 2.25rem auto 0;
+    min-height: 44px;
+    min-width: 120px;
+    padding: 0.7rem 1.2rem;
+  }
+}
+
 @media (max-width: 480px) {
   .page {
-    padding: 1.25rem;
+    padding: 1.25rem 1rem 2rem;
   }
 }

@@ -713,26 +713,55 @@ body.home-page {
 @media (max-width: 900px) {
   .hero-layout {
     min-height: auto;
-    grid-template-columns: 1fr .8fr;
-    gap: 20px;
-    padding-block: 75px;
+    grid-template-columns: 1fr .85fr;
+    gap: 28px;
+    padding-block: 64px;
   }
 
   .hero-visual {
-    min-height: 360px;
-    transform: scale(.88);
+    min-height: 340px;
+    transform: none;
   }
 
   .visual-card {
-    width: min(78vw, 370px);
+    width: min(100%, 320px);
+  }
+
+  .ring-one {
+    width: min(100%, 310px);
+    height: min(100%, 310px);
+  }
+
+  .ring-two {
+    width: min(112%, 380px);
+    height: min(112%, 380px);
   }
 
   .hero-logo {
     width: 100%;
   }
 
+  .intro-section,
+  .features-section {
+    padding: 84px 0;
+  }
+
   .intro-grid {
-    gap: 45px;
+    gap: 40px;
+  }
+
+  .features-heading {
+    display: block;
+    margin-bottom: 36px;
+  }
+
+  .features-heading>p {
+    max-width: 560px;
+    margin-top: 16px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .showcase-panel {
@@ -742,15 +771,16 @@ body.home-page {
 
 @media (max-width: 680px) {
   .container {
-    width: min(100% - 36px, 540px);
+    width: min(100% - 32px, 540px);
   }
 
   .nav {
-    min-height: 70px;
+    min-height: 66px;
+    gap: 12px;
   }
 
   .nav-links {
-    gap: 12px;
+    gap: 10px;
   }
 
   .nav-links>a:not(.nav-cta) {
@@ -758,105 +788,144 @@ body.home-page {
   }
 
   .nav-links .nav-cta {
-    padding: 0;
-    font-size: .85rem;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16px;
+    border: 1px solid rgba(156, 163, 175, .45);
+    border-radius: 999px;
+    background: rgba(75, 85, 99, .55);
+    color: #F9FAFB;
+    font-size: .84rem;
+    white-space: nowrap;
+  }
+
+  .nav-links .nav-cta:hover,
+  .nav-links .nav-cta:active {
+    background: rgba(107, 114, 128, .75);
+    border-color: #9CA3AF;
+    color: #FFFFFF;
   }
 
   .nav-brand {
     font-size: 1rem;
+    gap: 9px;
   }
 
   .nav-brand img {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
   }
 
   .hero-layout {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    gap: 25px;
-    padding-block: 68px 58px;
+    gap: 32px;
+    padding-block: 42px 48px;
   }
 
   .hero h1 {
-    margin-top: 20px;
-    font-size: clamp(2.65rem, 12vw, 4rem);
+    margin: 0 0 16px;
+    font-size: clamp(2rem, 8.8vw, 3.2rem);
+    line-height: 1.12;
+    overflow-wrap: break-word;
   }
 
   .hero-description {
     font-size: .95rem;
+    line-height: 1.72;
   }
 
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
-    margin-top: 27px;
+    margin-top: 24px;
   }
 
   .button {
     width: 100%;
+    min-height: 48px;
   }
 
   .hero-note {
-    margin-top: 28px;
+    margin-top: 24px;
   }
 
   .hero-visual {
-    min-height: 310px;
+    min-height: 280px;
     transform: none;
   }
 
   .visual-card {
-    width: min(82vw, 310px);
+    width: min(72vw, 270px);
   }
 
   .ring-one {
-    width: 300px;
-    height: 300px;
+    width: min(72vw, 270px);
+    height: min(72vw, 270px);
   }
 
   .ring-two {
-    width: 360px;
-    height: 360px;
+    width: min(88vw, 330px);
+    height: min(88vw, 330px);
   }
 
   .chip-top {
-    top: 30px;
+    top: 12px;
     right: 0;
   }
 
   .chip-bottom {
-    bottom: 25px;
+    bottom: 12px;
     left: 0;
   }
 
   .floating-chip {
-    padding: 9px 12px;
-    font-size: .7rem;
+    padding: 8px 12px;
+    border-radius: 12px;
+    font-size: .72rem;
   }
 
   .intro-section,
   .features-section {
-    padding: 75px 0;
+    padding: 58px 0;
   }
 
   .intro-grid {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 20px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(1.65rem, 7.2vw, 2.45rem);
+    line-height: 1.18;
+    overflow-wrap: break-word;
+  }
+
+  .intro-copy p {
+    margin-bottom: 0;
+    font-size: .95rem;
+    line-height: 1.75;
   }
 
   .features-heading {
     display: block;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
   }
 
   .features-heading h2 {
-    font-size: clamp(2.4rem, 11vw, 3.6rem);
+    font-size: clamp(1.75rem, 7.6vw, 2.7rem);
+    line-height: 1.16;
+    overflow-wrap: break-word;
   }
 
   .features-heading>p {
-    margin-top: 18px;
+    max-width: none;
+    margin-top: 14px;
+    font-size: .94rem;
+    line-height: 1.7;
   }
 
   .feature-grid {
@@ -865,43 +934,117 @@ body.home-page {
   }
 
   .feature-card {
-    min-height: 225px;
-    padding: 25px;
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .feature-icon {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 18px;
+    font-size: 1.35rem;
+  }
+
+  .feature-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .feature-card p {
+    max-width: none;
+    font-size: .9rem;
+    line-height: 1.65;
   }
 
   .showcase-section {
-    padding: 70px 0;
+    padding: 58px 0;
   }
 
   .showcase-panel {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    padding: 38px 27px;
-    gap: 27px;
+    padding: 32px 22px;
+    gap: 24px;
   }
 
   .showcase-decoration {
     right: -10px;
     bottom: -48px;
-    font-size: 12rem;
+    font-size: 10rem;
   }
 
   .contact-section {
-    padding: 82px 0 85px;
+    padding: 64px 0;
   }
 
   .contact-content h2 {
-    font-size: clamp(2.55rem, 12vw, 3.7rem);
+    margin: 0 auto 14px;
+    font-size: clamp(1.9rem, 8.5vw, 2.9rem);
+    line-height: 1.1;
+  }
+
+  .contact-content p {
+    font-size: .95rem;
+    line-height: 1.7;
+  }
+
+  .contact-content .button {
+    width: 100%;
+    max-width: 360px;
+    min-height: 48px;
+    margin-top: 24px;
+    padding: 12px 16px;
+    overflow-wrap: anywhere;
   }
 
   .footer-inner {
     width: 100%;
-    padding: 25px 22px;
+    min-height: auto;
+    padding: 24px 18px;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 13px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .nav-brand {
+    font-size: .95rem;
+  }
+
+  .nav-links .nav-cta {
+    padding: 0 13px;
+    font-size: .8rem;
+  }
+
+  .hero-layout {
+    padding-block: 34px 40px;
+    gap: 26px;
+  }
+
+  .hero-visual {
+    min-height: 245px;
+  }
+
+  .floating-chip {
+    padding: 7px 10px;
+    gap: 6px;
+    font-size: .68rem;
+  }
+
+  .intro-section,
+  .features-section,
+  .contact-section {
+    padding: 48px 0;
+  }
+
+  .feature-card {
+    padding: 20px;
   }
 }
 

@@ -5,16 +5,19 @@
 .apps-header h1 {
   color: var(--text-light);
   font-family: var(--font-display);
-  font-size: 2.6rem;
+  font-size: clamp(1.85rem, 7.5vw, 2.6rem);
   font-weight: 400;
   letter-spacing: 0.02em;
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
 }
 
 .apps-header p {
   color: var(--tone-light);
   font-family: var(--font-body);
-  font-size: 1.15rem;
+  font-size: clamp(0.95rem, 3.6vw, 1.15rem);
   font-weight: 500;
+  margin: 0;
 }
 
 /* Grid */
@@ -60,7 +63,9 @@
   background: var(--bg-app);
   border: 1px solid rgba(156, 163, 175, 0.35);
   border-radius: 12px;
+  flex-shrink: 0;
   height: 56px;
+  object-fit: contain;
   width: 56px;
 }
 
@@ -69,6 +74,7 @@
   font-family: var(--font-display);
   font-size: 1.35rem;
   font-weight: 400;
+  line-height: 1.25;
   text-align: left;
 }
 
@@ -148,8 +154,63 @@
   width: 18px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 820px) {
+  .app-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.55rem;
+  }
+
+  .app-btn {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.65rem 0.5rem;
+  }
+}
+
+@media (max-width: 720px) {
   .apps-grid {
     grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .apps-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .app-card {
+    border-radius: 16px;
+    gap: 0.75rem;
+    padding: 1.15rem;
+  }
+
+  .app-icon {
+    height: 50px;
+    width: 50px;
+  }
+
+  .app-name {
+    font-size: 1.15rem;
+  }
+
+  .app-desc {
+    font-size: 0.9rem;
+    margin: 0.15rem 0 0.25rem;
+    text-align: left;
+  }
+
+  .app-btn {
+    font-size: 0.88rem;
+  }
+
+  .back-home-button {
+    margin: 2rem auto 0;
+    min-height: 44px;
+    min-width: 120px;
+    padding: 0.7rem 1.2rem;
   }
 }

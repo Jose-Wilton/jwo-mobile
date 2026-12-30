@@ -7,15 +7,17 @@
 .details-header h1 {
   color: var(--text-light);
   font-family: var(--font-display);
-  font-size: 2.8rem;
+  font-size: clamp(1.75rem, 7.2vw, 2.8rem);
   font-weight: 400;
+  line-height: 1.2;
   margin-bottom: 0.8rem;
+  overflow-wrap: break-word;
 }
 
 .details-header p {
   color: var(--tone-light);
   font-family: var(--font-body);
-  font-size: 1.1rem;
+  font-size: clamp(0.95rem, 3.6vw, 1.1rem);
   font-weight: 500;
 }
 
@@ -40,6 +42,9 @@
 
 .details-icon {
   border-radius: 12px;
+  flex-shrink: 0;
+  height: auto;
+  object-fit: contain;
   width: 80px;
 }
 
@@ -48,6 +53,8 @@
   font-family: var(--font-display);
   font-size: 2.2rem;
   font-weight: 400;
+  line-height: 1.2;
+  text-align: left;
 }
 
 /* Descrição */
@@ -120,13 +127,23 @@
 
 /* Responsivo */
 @media (max-width: 600px) {
+  .details-header {
+    margin-bottom: 1.75rem;
+  }
+
   .details-card {
-    padding: 1.6rem;
+    border-radius: 16px;
+    padding: 1.4rem;
+  }
+
+  .details-card-header {
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
   }
 
   .details-icon {
-    height: 70px;
-    width: 70px;
+    height: 60px;
+    width: 60px;
   }
 
   .details-name {
@@ -134,10 +151,36 @@
   }
 
   .details-desc {
-    font-size: 0.9rem;
+    font-size: 0.94rem;
+    line-height: 1.65;
+  }
+
+  .details-highlights {
+    margin-top: 1.75rem;
+    text-align: left;
+  }
+
+  .details-highlights-title {
+    margin-bottom: 0.9rem;
+    text-align: center;
   }
 
   .details-highlights-list li {
-    font-size: 0.9rem;
+    font-size: 0.92rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .details-card {
+    padding: 1.2rem;
+  }
+
+  .details-icon {
+    height: 54px;
+    width: 54px;
+  }
+
+  .details-name {
+    font-size: 1.2rem;
   }
 }

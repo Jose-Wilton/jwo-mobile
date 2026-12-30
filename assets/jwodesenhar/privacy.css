@@ -5,16 +5,19 @@
 }
 
 .privacy-header h1 {
+  color: var(--text-light);
   font-family: 'Montserrat', sans-serif;
-  font-size: 2.8rem;
+  font-size: clamp(1.65rem, 7vw, 2.8rem);
   font-weight: 800;
+  line-height: 1.2;
   margin-bottom: 0.8rem;
+  overflow-wrap: break-word;
 }
 
 .privacy-header p {
   color: var(--text-light);
   font-family: 'Roboto', sans-serif;
-  font-size: 1.1rem;
+  font-size: clamp(0.95rem, 3.6vw, 1.1rem);
   font-weight: 400;
   opacity: 0.9;
 }
@@ -27,6 +30,7 @@
   max-width: 680px;
   margin: 0 auto;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  overflow-wrap: break-word;
   text-align: left;
 }
 
@@ -40,6 +44,9 @@
 
 .privacy-icon {
   width: 80px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
   border-radius: 12px;
 }
 
@@ -47,6 +54,7 @@
   font-family: 'Baloo 2', sans-serif;
   font-size: 1.4rem;
   font-weight: 800;
+  line-height: 1.25;
 }
 
 /*Descrição*/
@@ -106,14 +114,23 @@
 
 /*Responsivo*/
 @media (max-width: 600px) {
+  .privacy-header {
+    margin-bottom: 1.75rem;
+  }
 
   .privacy-card {
-    padding: 1.6rem;
+    border-radius: 16px;
+    padding: 1.4rem;
+  }
+
+  .privacy-card-header {
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
   }
 
   .privacy-icon {
-    height: 70px;
-    width: 70px;
+    height: 60px;
+    width: 60px;
   }
 
   .privacy-name {
@@ -121,11 +138,37 @@
   }
 
   .privacy-desc {
-    font-size: 0.9rem;
+    font-size: 0.94rem;
+    line-height: 1.6;
   }
 
   .privacy-section h2 {
+    font-size: 0.98rem;
+  }
+
+  .privacy-section p {
     font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .privacy-section ul {
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 420px) {
+  .privacy-card {
+    padding: 1.2rem;
+  }
+
+  .privacy-icon {
+    height: 54px;
+    width: 54px;
+  }
+
+  .privacy-name {
+    font-size: 1.15rem;
   }
 }
 
