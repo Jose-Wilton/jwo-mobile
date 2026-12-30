@@ -1,0 +1,226 @@
+/* Fundo da página */
+body {
+  background: linear-gradient(180deg, #171C26 0%, #111827 100%);
+  color: #F9FAFB;
+}
+
+/* Header Principal (Topo) */
+.download-header {
+  margin-bottom: 2.2rem;
+  text-align: center;
+}
+
+.download-header h1 {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: clamp(1.9rem, 7.5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0 0 0.65rem;
+  overflow-wrap: break-word;
+}
+
+.download-header p {
+  color: #9CA3AF;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(0.95rem, 3.6vw, 1.05rem);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Card Principal */
+.download-card {
+  background: #1F2633;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 2.2rem 2.4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header do Card (Ícone + Nome) */
+.download-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding-bottom: 1.4rem;
+  margin-bottom: 1.6rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.download-icon {
+  width: 76px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 16px;
+}
+
+.download-name {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  text-align: left;
+}
+
+/* Descrição */
+.download-desc {
+  color: #E5E7EB;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.75;
+  margin: 0;
+  text-align: center;
+}
+
+/* Botões Download */
+.download-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 1.75rem;
+  width: 100%;
+}
+
+.download-apk {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 48px;
+  padding: 0.85rem 1rem;
+  border: 1px solid #F3F4F6;
+  border-radius: 12px;
+  text-align: center;
+  background: #F3F4F6;
+  color: #111827;
+  text-decoration: none;
+
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.download-apk:hover {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.download-google-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 48px;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  text-align: center;
+  background: #171D28;
+  color: #F9FAFB;
+  text-decoration: none;
+
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.download-google-play:hover {
+  background: #283142;
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #FFFFFF;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+  transform: translateY(-2px);
+}
+
+/* Aviso */
+.download-warning {
+  background: #171D28;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  color: #9CA3AF;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.15rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .download-header {
+    margin-bottom: 1.65rem;
+  }
+
+  .download-card {
+    border-radius: 16px;
+    padding: 1.45rem;
+  }
+
+  .download-card-header {
+    gap: 0.9rem;
+    padding-bottom: 1.15rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .download-icon {
+    border-radius: 14px;
+    width: 60px;
+  }
+
+  .download-name {
+    font-size: 1.28rem;
+  }
+
+  .download-desc {
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  .download-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.4rem;
+  }
+
+  .download-apk,
+  .download-google-play {
+    width: 100%;
+    font-size: 0.94rem;
+    padding: 0.9rem 1rem;
+  }
+
+  .download-warning {
+    font-size: 0.78rem;
+    padding: 0.9rem 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .download-card {
+    padding: 1.2rem;
+  }
+
+  .download-icon {
+    width: 54px;
+  }
+
+  .download-name {
+    font-size: 1.18rem;
+  }
+}

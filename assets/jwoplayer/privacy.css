@@ -1,0 +1,239 @@
+/* Fundo da página */
+body {
+  background: linear-gradient(180deg, #171C26 0%, #111827 100%);
+  color: #F9FAFB;
+}
+
+/* Header Principal (Topo) */
+.privacy-header {
+  text-align: center;
+  margin-bottom: 2.2rem;
+}
+
+.privacy-header h1 {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: clamp(1.85rem, 7.2vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0 0 0.65rem;
+  overflow-wrap: break-word;
+}
+
+.privacy-header p {
+  color: #9CA3AF;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(0.95rem, 3.6vw, 1.05rem);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Card Principal */
+.privacy-card {
+  background: #1F2633;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 2.4rem 2.6rem;
+  max-width: 720px;
+  margin: 0 auto;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  overflow-wrap: break-word;
+  text-align: left;
+}
+
+/* Header do Card (Ícone + Nome) */
+.privacy-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.privacy-icon {
+  width: 76px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 16px;
+}
+
+.privacy-name {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+/* Descrição */
+.privacy-desc {
+  color: #E5E7EB;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.75;
+  margin: 0 0 1.6rem;
+  text-align: left;
+}
+
+.privacy-desc strong {
+  color: #FFFFFF;
+  font-weight: 800;
+}
+
+/* Seções da Política */
+.privacy-section {
+  background: #171D28;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1.4rem 1.55rem;
+  margin-top: 1.25rem;
+}
+
+.privacy-section h2 {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 0.65rem;
+}
+
+.privacy-section p {
+  color: #D1D5DB;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.93rem;
+  font-weight: 600;
+  line-height: 1.7;
+  margin: 0 0 0.65rem;
+}
+
+.privacy-section p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-section ul {
+  color: #D1D5DB;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.91rem;
+  font-weight: 600;
+  line-height: 1.65;
+  padding-left: 1.25rem;
+  margin: 0.5rem 0 0;
+}
+
+.privacy-section li {
+  margin-bottom: 0.35rem;
+}
+
+.privacy-section li:last-child {
+  margin-bottom: 0;
+}
+
+/* Texto Final */
+.privacy-update {
+  color: #9CA3AF;
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Links da Política de Privacidade */
+.privacy-card a {
+  color: #F3F4F6;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(243, 244, 246, 0.5);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.privacy-card a:hover {
+  color: #FFFFFF;
+  text-decoration-color: #FFFFFF;
+}
+
+.privacy-card a:focus-visible {
+  outline: 2px solid #9CA3AF;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .privacy-header {
+    margin-bottom: 1.65rem;
+  }
+
+  .privacy-card {
+    border-radius: 16px;
+    padding: 1.45rem;
+  }
+
+  .privacy-card-header {
+    gap: 0.9rem;
+    padding-bottom: 1.15rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .privacy-icon {
+    border-radius: 14px;
+    height: 60px;
+    width: 60px;
+  }
+
+  .privacy-name {
+    font-size: 1.28rem;
+  }
+
+  .privacy-desc {
+    font-size: 0.93rem;
+    line-height: 1.7;
+  }
+
+  .privacy-section {
+    padding: 1.15rem 1.2rem;
+    margin-top: 1rem;
+  }
+
+  .privacy-section h2 {
+    font-size: 1.08rem;
+  }
+
+  .privacy-section p {
+    font-size: 0.91rem;
+    line-height: 1.65;
+  }
+
+  .privacy-section ul {
+    font-size: 0.89rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 420px) {
+  .privacy-card {
+    padding: 1.2rem;
+  }
+
+  .privacy-icon {
+    height: 54px;
+    width: 54px;
+  }
+
+  .privacy-name {
+    font-size: 1.18rem;
+  }
+
+  .privacy-section {
+    padding: 1rem;
+  }
+}

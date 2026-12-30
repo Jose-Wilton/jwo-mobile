@@ -1,0 +1,207 @@
+/* Fundo da página */
+body {
+  background: linear-gradient(180deg, #171C26 0%, #111827 100%);
+  color: #F9FAFB;
+}
+
+/* Header Principal (Topo) */
+.details-header {
+  margin-bottom: 2.2rem;
+  text-align: center;
+}
+
+.details-header h1 {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: clamp(1.9rem, 7.5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0 0 0.65rem;
+  overflow-wrap: break-word;
+}
+
+.details-header p {
+  color: #9CA3AF;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(0.95rem, 3.6vw, 1.05rem);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Card Principal */
+.details-card {
+  background: #1F2633;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 2.4rem 2.6rem;
+}
+
+/* Header do Card (Ícone + Nome) */
+.details-card-header {
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  gap: 1.15rem;
+  margin-bottom: 1.8rem;
+  padding-bottom: 1.5rem;
+}
+
+.details-icon {
+  border-radius: 16px;
+  flex-shrink: 0;
+  height: auto;
+  object-fit: contain;
+  width: 76px;
+}
+
+.details-name {
+  color: #FFFFFF;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  text-align: left;
+}
+
+/* Descrição */
+.details-desc {
+  color: #E5E7EB;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.75;
+  margin: 0;
+  text-align: left;
+}
+
+/* Destaques Modernos */
+.details-highlights {
+  background: #171D28;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  margin-top: 2.2rem;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.details-highlights-title {
+  color: #FFFFFF;
+  display: block;
+  font-family: 'Baloo Bhai 2', 'Manrope', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+
+/* Remove pontos padrão */
+.details-highlights-list {
+  display: inline-block;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* Cada item */
+.details-highlights-list li {
+  color: #E5E7EB;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.94rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  padding-left: 26px;
+  position: relative;
+}
+
+.details-highlights-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Ícone check */
+.details-highlights-list li::before {
+  color: #9CA3AF;
+  content: "✓";
+  font-size: 0.95rem;
+  font-weight: 800;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+/* Texto Final */
+.details-desc strong {
+  color: #F9FAFB;
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 800;
+  margin-top: 2rem;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .details-header {
+    margin-bottom: 1.65rem;
+  }
+
+  .details-card {
+    border-radius: 16px;
+    padding: 1.45rem;
+  }
+
+  .details-card-header {
+    gap: 0.9rem;
+    margin-bottom: 1.35rem;
+    padding-bottom: 1.15rem;
+  }
+
+  .details-icon {
+    border-radius: 14px;
+    height: 60px;
+    width: 60px;
+  }
+
+  .details-name {
+    font-size: 1.28rem;
+  }
+
+  .details-desc {
+    font-size: 0.93rem;
+    line-height: 1.7;
+  }
+
+  .details-highlights {
+    margin-top: 1.75rem;
+    padding: 1.35rem 1.15rem;
+    text-align: left;
+  }
+
+  .details-highlights-title {
+    margin-bottom: 0.95rem;
+    text-align: center;
+  }
+
+  .details-highlights-list li {
+    font-size: 0.91rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .details-card {
+    padding: 1.2rem;
+  }
+
+  .details-icon {
+    height: 54px;
+    width: 54px;
+  }
+
+  .details-name {
+    font-size: 1.18rem;
+  }
+}
