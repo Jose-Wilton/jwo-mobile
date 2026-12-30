@@ -1,28 +1,29 @@
-/* Header Principal (Topo)*/
+/* Header Principal (Topo) */
 .download-header {
   margin-bottom: 2rem;
   text-align: center;
 }
 
 .download-header h1 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 2.5rem;
-  font-weight: 800;
+  color: var(--text-light);
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 400;
 }
 
 .download-header p {
-  color: var(--text-light);
-  font-family: 'Roboto', sans-serif;
-  font-size: 1.2rem;
-  font-weight: 400;
-  opacity: 0.9;
-
+  color: var(--tone-light);
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 500;
 }
 
-/*Card Principal*/
+/* Card Principal */
 .download-card {
   background: var(--card-bg);
+  border: 1px solid rgba(156, 163, 175, 0.45);
   border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(55, 65, 81, 0.22);
   max-width: 520px;
   margin: 0 auto;
   padding: 2rem;
@@ -46,85 +47,100 @@
 }
 
 .download-name {
-  color: var(--text-dark);
-  font-family: 'Baloo 2', sans-serif;
-  font-size: 1.4rem;
-  font-weight: 800;
+  color: var(--tone-dark);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
 }
 
 /* Descrição */
 .download-desc {
-  font-family: 'Poppins', sans-serif;
+  color: var(--tone-mid-dark);
+  font-family: var(--font-body);
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.6;
   margin-top: 1rem;
   text-align: center;
-  
 }
 
-/* Botão Download */
-/* Novo container para organizar os botões lado a lado */
+/* Botões Download */
 .download-actions {
   display: flex;
   gap: 10px;
   margin-top: 1.5rem;
   width: 100%;
 }
+
 .download-apk {
   display: block;
   flex: 1;
   padding: 0.9rem;
+  border: 1px solid var(--tone-dark);
   border-radius: 10px;
   text-align: center;
-  background: var(--bg-app);
-  color: var(--text-dark);
+  background: var(--tone-dark);
+  color: var(--text-light);
   text-decoration: none;
 
-  font-family: 'Poppins', sans-serif;
-  font-size: 1rem;
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
 
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.download-apk:hover {
+  background: var(--tone-mid-dark);
+  border-color: var(--tone-mid-dark);
+  box-shadow: 0 10px 25px rgba(55, 65, 81, 0.25);
+  transform: translateY(-2px);
 }
 
 .download-google-play {
   display: block;
   flex: 1;
   padding: 0.9rem;
-
+  border: 1px solid var(--tone-light);
   border-radius: 10px;
   text-align: center;
   background: var(--bg-app);
-  color: var(--text-dark);
+  color: var(--tone-dark);
   text-decoration: none;
 
-  font-family: 'Poppins', sans-serif;
-  font-size: 1rem;
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
 
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.download-google-play:hover {
+  background: var(--tone-mid-dark);
+  border-color: var(--tone-mid-dark);
+  color: var(--text-light);
+  box-shadow: 0 10px 25px rgba(55, 65, 81, 0.22);
+  transform: translateY(-2px);
 }
 
 .download-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 10px 25px rgba(55, 65, 81, 0.22);
 }
 
 /* Aviso */
 .download-warning {
-  color: var(--text-dark);
-  font-size: 0.75rem;
-  opacity: 0.8;
+  color: var(--tone-mid);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
   margin-top: 1.2rem;
   line-height: 1.5;
   text-align: center;
-  font-family: 'Poppins', sans-serif;
 }
 
 /* Responsivo */
 @media (max-width: 600px) {
-
   .download-card {
     padding: 1.4rem;
   }
@@ -134,7 +150,7 @@
   }
 
   .download-name {
-    font-size: 1.1rem;
+    font-size: 1.25rem;
   }
 
   .download-desc {
@@ -145,8 +161,8 @@
     font-size: 1rem;
     padding: 1rem;
   }
-  .download-warning {
-    font-size: 0.65rem;
-  } 
 
+  .download-warning {
+    font-size: 0.7rem;
+  }
 }

@@ -1,32 +1,33 @@
-/* Header Principal (Topo)*/
+/* Header Principal (Topo) */
 .privacy-header {
   text-align: center;
   margin-bottom: 2.5rem;
 }
 
 .privacy-header h1 {
-  font-family: 'Montserrat', sans-serif;
+  color: var(--text-light);
+  font-family: var(--font-display);
   font-size: 2.8rem;
-  font-weight: 800;
+  font-weight: 400;
   margin-bottom: 0.8rem;
 }
 
 .privacy-header p {
-  color: var(--text-light);
-  font-family: 'Roboto', sans-serif;
+  color: var(--tone-light);
+  font-family: var(--font-body);
   font-size: 1.1rem;
-  font-weight: 400;
-  opacity: 0.9;
+  font-weight: 500;
 }
 
-/* Card Principal*/
+/* Card Principal */
 .privacy-card {
   background: var(--card-bg);
+  border: 1px solid rgba(156, 163, 175, 0.45);
   border-radius: 20px;
   padding: 2rem;
   max-width: 680px;
   margin: 0 auto;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 15px 40px rgba(55, 65, 81, 0.22);
   text-align: left;
 }
 
@@ -44,18 +45,19 @@
 }
 
 .privacy-name {
-  font-family: 'Baloo 2', sans-serif;
-  font-size: 1.4rem;
-  font-weight: 800;
+  color: var(--tone-dark);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
 }
 
-/*Descrição*/
+/* Descrição */
 .privacy-desc {
-  color: var(--text-dark);
-  font-family: 'Roboto', sans-serif;
+  color: var(--tone-mid-dark);
+  font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 500;
-  line-height: 1.4;
+  line-height: 1.55;
   margin: 1rem auto 0;
   max-width: 560px;
   text-align: left;
@@ -67,46 +69,45 @@
 }
 
 .privacy-section h2 {
-  color: var(--text-dark);
-  font-family: 'Roboto', sans-serif;
-  font-size: 1rem;
-  font-weight: 800;
-  margin-bottom: 0.4rem;
+  color: var(--tone-dark);
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 400;
+  margin-bottom: 0.45rem;
 }
 
 .privacy-section p {
-  color: var(--text-dark);
-  font-family: 'Poppins', sans-serif;
-  font-size: 0.9rem;
+  color: var(--tone-mid-dark);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
   font-weight: 500;
-  line-height: 1.4;
+  line-height: 1.55;
   margin-bottom: 0.5rem;
 }
 
 .privacy-section ul {
-  color: var(--text-dark);
-  font-family: 'Poppins', sans-serif;
-  font-size: 0.8rem;
+  color: var(--tone-mid-dark);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
   font-weight: 500;
-  line-height: 1.4;
+  line-height: 1.5;
   padding-left: 1.2rem;
   margin: 0.5rem 0;
 }
 
 /* Texto Final */
 .privacy-update {
+  color: var(--tone-mid);
   display: block;
-  font-family: 'Roboto', sans-serif;
+  font-family: var(--font-body);
   font-size: 0.9rem;
   font-weight: 600;
   margin-top: 2.2rem;
-  opacity: 0.4;
   text-align: center;
 }
 
-/*Responsivo*/
+/* Responsivo */
 @media (max-width: 600px) {
-
   .privacy-card {
     padding: 1.6rem;
   }
@@ -117,7 +118,7 @@
   }
 
   .privacy-name {
-    font-size: 1.2rem;
+    font-size: 1.3rem;
   }
 
   .privacy-desc {
@@ -125,29 +126,23 @@
   }
 
   .privacy-section h2 {
-    font-size: 0.9rem;
+    font-size: 1rem;
   }
 }
 
-
 /* Links da Política de Privacidade */
-
 .privacy-card a {
   color: #374151;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
   transition: color 0.2s ease;
 }
 
-/* Efeito ao passar o mouse */
-
 .privacy-card a:hover {
   color: #6B7280;
 }
-
-/* Acessibilidade pelo teclado */
 
 .privacy-card a:focus-visible {
   outline: 2px solid #374151;
