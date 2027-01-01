@@ -677,9 +677,31 @@ body.home-page {
   background: #0B1220;
   color: #AEB7C3;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 20px;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #9CA3AF;
+  text-decoration: none;
+  font-family: var(--home-font);
+  font-size: .78rem;
+  font-weight: 500;
+  transition: color .2s ease;
+}
+
+.footer-links a:hover {
+  color: #FFFFFF;
 }
 
 .footer-brand {
@@ -1004,7 +1026,16 @@ body.home-page {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 10px;
+    gap: 12px;
+  }
+
+  .footer-links {
+    gap: 18px;
+  }
+
+  .footer-links a {
+    padding: 4px 2px;
+    font-size: .82rem;
   }
 }
 
